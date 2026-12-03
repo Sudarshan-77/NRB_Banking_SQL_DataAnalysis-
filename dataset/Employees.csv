@@ -1,0 +1,17 @@
+EmployeeID,FullName,Designation,BranchID,Salary,HireDate,ManagerID
+1,Ramesh Pradhan,Regional Director,7,250000.0,2008-04-01,
+2,Sushila Maharjan,Branch Manager,7,160000.0,2012-07-15,1
+3,Bishnu Dahal,Branch Manager,9,155000.0,2013-02-01,1
+4,Kabita Ghimire,Branch Manager,11,150000.0,2014-09-10,1
+5,Anup Lamsal,Loan Officer,7,85000.0,2017-03-05,2
+6,Pratima Gautam,Teller,7,52000.0,2020-01-20,2
+7,Niraj Silwal,Credit Analyst,9,90000.0,2018-06-01,3
+8,Reshma Paudel,Teller,9,50000.0,2021-08-11,3
+9,Umesh Regmi,Relationship Manager,9,95000.0,2016-11-03,3
+10,Alina Maskey,Loan Officer,11,82000.0,2019-05-17,4
+11,Dhiraj Khatiwada,Teller,11,48000.0,2022-02-14,4
+12,Sarmila Timilsina,Compliance Officer,11,98000.0,2015-10-25,4
+13,Bibek Aryal,Assistant Loan Officer,7,60000.0,2023-04-03,5
+14,Rupa Bajracharya,Assistant Teller,9,40000.0,2024-01-08,8
+15,Sagar Thakuri,Relationship Manager,7,92000.0,2017-12-12,2
+16,Mina Shahi,Credit Analyst,11,88000.0,2020-09-09,4

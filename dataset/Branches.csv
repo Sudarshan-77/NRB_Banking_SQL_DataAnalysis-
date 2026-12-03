@@ -1,0 +1,21 @@
+BranchID,BankID,BranchName,Province,District
+1,1,New Road Branch,Bagmati,Kathmandu
+2,1,Biratnagar Branch,Koshi,Morang
+3,2,Singha Durbar Plaza,Bagmati,Kathmandu
+4,2,Butwal Branch,Lumbini,Rupandehi
+5,3,Ramshah Path,Bagmati,Kathmandu
+6,3,Birgunj Branch,Madhesh,Parsa
+7,4,Durbar Marg,Bagmati,Kathmandu
+8,4,Pokhara Lakeside,Gandaki,Kaski
+9,5,Durbarmarg Main,Bagmati,Kathmandu
+10,5,Itahari Branch,Koshi,Sunsari
+11,6,Naya Baneshwor,Bagmati,Kathmandu
+12,6,Lalitpur Pulchowk,Bagmati,Lalitpur
+13,7,Thamel Branch,Bagmati,Kathmandu
+14,7,Janakpur Branch,Madhesh,Dhanusha
+15,8,Bharatpur Branch,Bagmati,Chitwan
+16,8,Dhangadhi Branch,Sudurpashchim,Kailali
+17,9,Bhaktapur Branch,Bagmati,Bhaktapur
+18,9,Surkhet Branch,Karnali,Surkhet
+19,10,Pokhara Prithvi Chowk,Gandaki,Kaski
+20,10,Butwal Traffic Chowk,Lumbini,Rupandehi

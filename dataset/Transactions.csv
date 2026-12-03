@@ -1,0 +1,101 @@
+TransactionID,AccountID,TxnDate,TxnType,Amount,Channel
+1,37,2026-01-29,Transfer,53010.0,Branch
+2,17,2026-09-18,Withdrawal,37340.0,ATM
+3,28,2026-04-30,Transfer,59970.0,QR Payment
+4,20,2026-07-11,Deposit,33920.0,Mobile Banking
+5,32,2026-06-09,Withdrawal,78670.0,ATM
+6,12,2026-09-06,Withdrawal,26190.0,Branch
+7,25,2026-07-29,Transfer,86720.0,Branch
+8,13,2026-05-16,Deposit,62070.0,ATM
+9,8,2026-04-22,Interest,200.0,QR Payment
+10,22,2026-07-14,Withdrawal,65430.0,QR Payment
+11,37,2026-09-18,Transfer,26890.0,Branch
+12,6,2026-06-20,Deposit,64760.0,QR Payment
+13,18,2026-03-25,Deposit,32090.0,Mobile Banking
+14,21,2026-03-10,Withdrawal,59520.0,Connect IPS
+15,14,2026-09-03,Interest,127.0,Connect IPS
+16,25,2026-03-29,Transfer,89040.0,QR Payment
+17,2,2026-03-16,Deposit,89320.0,ATM
+18,2,2026-01-02,Transfer,85370.0,Mobile Banking
+19,5,2026-09-30,Deposit,36420.0,ATM
+20,17,2026-09-06,Deposit,54450.0,Branch
+21,5,2026-03-02,Deposit,50390.0,Mobile Banking
+22,34,2026-09-23,Transfer,20810.0,ATM
+23,25,2026-06-26,Withdrawal,75700.0,Branch
+24,5,2026-09-11,Transfer,15390.0,Mobile Banking
+25,18,2026-03-28,Transfer,38030.0,Mobile Banking
+26,30,2026-06-15,Withdrawal,55340.0,Connect IPS
+27,28,2026-08-26,Deposit,33190.0,ATM
+28,25,2026-07-29,Transfer,58360.0,QR Payment
+29,27,2026-03-07,Deposit,73360.0,Connect IPS
+30,20,2026-06-13,Deposit,20300.0,Mobile Banking
+31,31,2026-04-30,Deposit,44930.0,Mobile Banking
+32,11,2026-05-18,Withdrawal,21190.0,Mobile Banking
+33,32,2026-01-12,Withdrawal,66440.0,QR Payment
+34,24,2026-02-18,Withdrawal,56180.0,Connect IPS
+35,39,2026-06-30,Withdrawal,70530.0,Mobile Banking
+36,4,2026-01-06,Transfer,29330.0,Mobile Banking
+37,40,2026-06-21,Transfer,22390.0,QR Payment
+38,29,2026-09-05,Transfer,78970.0,Mobile Banking
+39,1,2026-03-03,Deposit,37020.0,Mobile Banking
+40,23,2026-08-23,Deposit,35270.0,QR Payment
+41,20,2026-02-10,Withdrawal,61520.0,QR Payment
+42,14,2026-02-18,Withdrawal,2860.0,ATM
+43,24,2026-04-16,Interest,3846.0,QR Payment
+44,12,2026-08-02,Transfer,14800.0,QR Payment
+45,40,2026-05-19,Deposit,5630.0,Connect IPS
+46,3,2026-04-29,Deposit,85110.0,Connect IPS
+47,24,2026-09-03,Deposit,53070.0,Mobile Banking
+48,35,2026-01-19,Transfer,41970.0,Connect IPS
+49,10,2026-05-10,Deposit,60990.0,Connect IPS
+50,14,2026-07-24,Deposit,84930.0,Mobile Banking
+51,15,2026-02-03,Withdrawal,68310.0,QR Payment
+52,39,2026-09-05,Transfer,49920.0,QR Payment
+53,6,2026-06-16,Transfer,86590.0,Connect IPS
+54,23,2026-04-03,Withdrawal,59990.0,Branch
+55,40,2026-05-12,Transfer,29560.0,QR Payment
+56,37,2026-04-20,Transfer,18420.0,Branch
+57,32,2026-09-18,Deposit,71280.0,QR Payment
+58,10,2026-09-08,Withdrawal,45340.0,ATM
+59,40,2026-07-06,Withdrawal,54370.0,Connect IPS
+60,39,2026-04-07,Withdrawal,89320.0,ATM
+61,40,2026-03-15,Transfer,26080.0,ATM
+62,4,2026-05-24,Transfer,6650.0,Mobile Banking
+63,13,2026-07-02,Deposit,89520.0,ATM
+64,32,2026-04-06,Deposit,9780.0,ATM
+65,29,2026-01-15,Withdrawal,81230.0,Mobile Banking
+66,16,2026-02-17,Withdrawal,89920.0,Connect IPS
+67,29,2026-03-16,Deposit,54160.0,QR Payment
+68,3,2026-02-18,Withdrawal,10530.0,Mobile Banking
+69,18,2026-03-25,Deposit,5600.0,QR Payment
+70,14,2026-08-05,Transfer,15750.0,Connect IPS
+71,14,2026-05-04,Transfer,28960.0,ATM
+72,35,2026-08-05,Deposit,26970.0,Connect IPS
+73,32,2026-06-08,Transfer,35270.0,Connect IPS
+74,40,2026-04-19,Withdrawal,16030.0,ATM
+75,9,2026-03-22,Transfer,58980.0,Branch
+76,13,2026-04-07,Deposit,72030.0,Connect IPS
+77,2,2026-05-18,Withdrawal,24730.0,Mobile Banking
+78,26,2026-09-24,Deposit,79080.0,Connect IPS
+79,20,2026-03-12,Transfer,80980.0,Branch
+80,11,2026-08-22,Withdrawal,59810.0,Connect IPS
+81,4,2026-05-11,Transfer,54450.0,Branch
+82,32,2026-09-29,Withdrawal,87080.0,Branch
+83,20,2026-01-22,Deposit,14190.0,Branch
+84,37,2026-07-17,Transfer,18820.0,QR Payment
+85,32,2026-01-12,Withdrawal,89600.0,ATM
+86,23,2026-07-20,Deposit,18220.0,Branch
+87,12,2026-01-10,Withdrawal,42770.0,Branch
+88,5,2026-03-03,Transfer,86330.0,Mobile Banking
+89,11,2026-05-04,Deposit,78130.0,Mobile Banking
+90,32,2026-05-03,Withdrawal,66540.0,QR Payment
+91,23,2026-05-08,Withdrawal,81110.0,QR Payment
+92,13,2026-09-01,Withdrawal,19630.0,QR Payment
+93,27,2026-09-13,Withdrawal,3670.0,ATM
+94,27,2026-08-27,Transfer,87750.0,ATM
+95,21,2026-06-10,Deposit,86410.0,Mobile Banking
+96,30,2026-06-30,Transfer,5300.0,QR Payment
+97,37,2026-03-04,Deposit,87890.0,QR Payment
+98,26,2026-03-29,Transfer,13440.0,Connect IPS
+99,28,2026-08-01,Transfer,18310.0,Connect IPS
+100,1,2026-05-15,Deposit,9370.0,ATM

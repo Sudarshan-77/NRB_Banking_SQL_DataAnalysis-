@@ -1,0 +1,31 @@
+CustomerID,FullName,Gender,DateOfBirth,Province,District,Occupation,KYCStatus,JoinDate
+1,Aarav Sharma,M,1970-05-06,Bagmati,Kathmandu,Businessperson,Verified,2018-08-01
+2,Sunita Thapa,F,1987-07-18,Bagmati,Kathmandu,Teacher,Verified,2020-09-27
+3,Bikash Gurung,M,1994-01-12,Bagmati,Kathmandu,Foreign Employee,Verified,2024-08-23
+4,Anita Rai,F,1969-08-09,Bagmati,Kathmandu,,Verified,2024-11-30
+5,Ramesh Adhikari,M,1975-01-07,Bagmati,Kathmandu,Farmer,Verified,2021-09-27
+6,Sita Karki,F,1992-11-17,Bagmati,Kathmandu,Accountant,Verified,2021-03-29
+7,Prakash Shrestha,M,1983-11-14,Bagmati,Lalitpur,Student,Verified,2023-10-14
+8,Maya Tamang,F,1990-09-07,Bagmati,Lalitpur,Engineer,Verified,2021-02-21
+9,Sandeep Poudel,M,2002-10-15,Bagmati,Lalitpur,Driver,Pending,2023-03-12
+10,Kamala Bhandari,F,1999-11-02,Bagmati,Bhaktapur,,Verified,2023-08-13
+11,Suresh Magar,M,1987-01-08,Bagmati,Bhaktapur,Businessperson,Verified,2023-06-04
+12,Rina Basnet,F,1999-09-06,Bagmati,Chitwan,Teacher,Verified,2021-07-30
+13,Dipak Joshi,M,1984-10-14,Koshi,Morang,Foreign Employee,Verified,2017-09-09
+14,Sabina Limbu,F,1965-02-11,Koshi,Morang,Doctor,Verified,2021-11-20
+15,Nabin Khadka,M,1968-08-15,Koshi,Sunsari,,Verified,2016-03-29
+16,Pooja Neupane,F,1977-11-20,Koshi,Sunsari,Accountant,Verified,2024-02-28
+17,Santosh Yadav,M,1969-05-26,Gandaki,Kaski,Student,Verified,2020-01-16
+18,Laxmi Chaudhary,F,1965-07-08,Gandaki,Kaski,Engineer,Pending,2024-02-20
+19,Rajesh Mahato,M,1995-09-26,Gandaki,Kaski,Driver,Verified,2020-07-01
+20,Sarita Sah,F,1995-06-24,Lumbini,Rupandehi,Shopkeeper,Verified,2018-07-11
+21,Hari Oli,M,1974-06-07,Lumbini,Rupandehi,Businessperson,Verified,2019-06-16
+22,Gita Rawal,F,1976-04-13,Lumbini,Rupandehi,,Verified,2018-11-25
+23,Kiran Bista,M,1980-12-31,Madhesh,Parsa,Foreign Employee,Verified,2024-01-11
+24,Samjhana Dhakal,F,1981-11-19,Madhesh,Parsa,Doctor,Verified,2023-05-14
+25,Binod Saud,M,1988-01-15,Madhesh,Dhanusha,Farmer,Verified,2022-02-25
+26,Manisha Bohara,F,1968-06-04,Karnali,Surkhet,Accountant,Verified,2023-02-09
+27,Anil Pandey,M,1980-04-09,Karnali,Surkhet,Student,Pending,2016-01-03
+28,Shova Acharya,F,1990-01-03,Sudurpashchim,Kailali,,Verified,2021-01-12
+29,Roshan Subedi,M,1978-02-08,Sudurpashchim,Kailali,Driver,Verified,2018-03-24
+30,Nirmala Koirala,F,1985-07-09,Sudurpashchim,Kailali,Shopkeeper,Verified,2016-07-31
