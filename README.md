@@ -9,11 +9,25 @@ Practiced SQL on a Nepal banking database (banks, branches, customers, accounts,
 ## 📁 Project Structure
 
 ```text
-NEPAL_BANKING_ANALYSIS_USING_SQL_SERVER/
+NRB_BANKING_SQL_ANALYSIS/
 │
-├── NRB_Banking_SQL_40_Questions_Solutions.ipynb
-├── NRB_Banking_Dataset.xlsx      # all 8 tables, one sheet each
-├── nrb_csv/                      # the same tables as CSV files
+├── dataset/
+│   ├── Accounts.csv
+│   ├── Banks.csv
+│   ├── Branches.csv
+│   ├── Customers.csv
+│   ├── Employees.csv
+│   ├── Loans.csv
+│   ├── Remittances.csv
+│   ├── Transactions.csv
+│   └── nrb_csv.zip
+│
+├── notebook/
+│   └── Nepal_Rastra_Bank_Dataanlysis_Using_SQL.ipynb
+│
+├── certificate/
+│   └── SQL_Certificate.pdf
+│
 └── README.md
 ```
 
