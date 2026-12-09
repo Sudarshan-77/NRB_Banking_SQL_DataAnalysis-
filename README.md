@@ -1,12 +1,12 @@
 # Nepal-Rastra-Banks(Data Analysis) - SQL SERVER
 
-## 📌 Project Overview
+## Project Overview
 
 Practiced SQL on a Nepal banking database (banks, branches, customers, accounts, transactions, loans, employees, remittances) using **Microsoft SQL Server (T-SQL)** from a Jupyter Notebook. The notebook covers 40 questions, from basic filtering to joins, CTEs, recursive CTEs, and set operators.
 
 **Author:** Sudarshan
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 NRB_BANKING_SQL_ANALYSIS/
@@ -31,7 +31,7 @@ NRB_BANKING_SQL_ANALYSIS/
 └── README.md
 ```
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Microsoft SQL Server (T-SQL)
 - Python
@@ -39,7 +39,7 @@ NRB_BANKING_SQL_ANALYSIS/
 - `ipython-sql` (`%sql` / `%%sql` magic)
 - `pymssql` and SQLAlchemy
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Create a relational schema with primary and foreign keys.
 - Retrieve and filter records with `SELECT`, `WHERE`, `IN`, `BETWEEN`, `LIKE`, `TOP`.
@@ -50,7 +50,7 @@ NRB_BANKING_SQL_ANALYSIS/
 - Work with dates and strings: `DATENAME`, `STRING_AGG`, `CAST`, `CONVERT`.
 - Compare result sets with `INTERSECT` and `EXCEPT`.
 
-## 🗄️ Database and Tables
+## Database and Tables
 
 - **Database:** `Data_Analysis_Using_SQL`
 
@@ -67,7 +67,7 @@ NRB_BANKING_SQL_ANALYSIS/
 
 **Relationships:** Banks → Branches → Accounts / Loans / Employees; Customers → Accounts / Loans / Remittances; Accounts → Transactions; Employees.ManagerID → Employees.EmployeeID.
 
-## 🔍 Topics Covered (40 Questions)
+## Topics Covered (40 Questions)
 
 | Phase | Questions | Topics |
 |---|---|---|
@@ -76,7 +76,7 @@ NRB_BANKING_SQL_ANALYSIS/
 | 2. Joins | Q21 - Q29 | `INNER JOIN`, `LEFT JOIN`, `SELF JOIN`, `CROSS JOIN`, avoiding double counting |
 | 3. Intermediate Analysis | Q30 - Q40 | `CASE`, conditional aggregation, subquery, `EXISTS`, string functions, CTE, recursive CTE, date functions, `STRING_AGG`, `INTERSECT` / `EXCEPT` |
 
-## ▶️ How to Run
+## How to Run
 
 **1. Install the requirements**
 ```bash
@@ -98,18 +98,6 @@ jupyter notebook
 
 **5. Run the cells from top to bottom.** The setup cells drop old tables, create the 8 tables, and insert the data. Then solve each question in its own SQL cell.
 
-> 🔒 **Security:** never commit your real username or password to GitHub. Replace the connection string with placeholders, or keep credentials in an environment variable or a local config file.
+>  **Security:** never commit your real username or password to GitHub. Replace the connection string with placeholders, or keep credentials in an environment variable or a local config file.
 
-## ⚠️ Notes
 
-- Bank names, provinces, and districts are real. Customer-level data (people, balances, transactions, loans) is **fictional, generated for practice**. Nepal Rastra Bank publishes only aggregate statistics.
-- The setup cells drop and recreate the tables, so they are safe to re-run.
-- When joining Accounts, Loans, and Transactions together, aggregate first (or use a CTE) to avoid double counting.
-- `LEFT JOIN` with `IS NULL` finds gaps, such as customers with no loans.
-
-## 🚀 Future Improvements
-
-- Add window functions (`RANK`, `LAG`, running totals) for transaction trends.
-- Add `PIVOT` / `UNPIVOT` questions.
-- Build a dashboard in Power BI.
-- Add charts of the SQL results using Matplotlib.
